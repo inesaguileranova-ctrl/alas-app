@@ -1,0 +1,149 @@
+.onboarding-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1B5E20 0%, #43A047 100%);
+  padding: 20px;
+}
+
+.onboarding-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.onboarding-card h1 {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #1B5E20;
+  text-align: center;
+  margin: 0;
+}
+
+.onboarding-subtitle {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  margin: 8px 0 30px 0;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+.form-section h2 {
+  color: #1B5E20;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #1B5E20;
+  box-shadow: 0 0 0 3px rgba(27, 94, 32, 0.1);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.checkbox-label input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin: 0;
+}
+
+.photo-upload {
+  margin-bottom: 15px;
+}
+
+.file-input {
+  display: none;
+}
+
+.photo-label {
+  display: block;
+  background: #E8F5E9;
+  color: #1B5E20;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  border: 2px dashed #1B5E20;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.photo-label:active {
+  background: #1B5E20;
+  color: white;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.btn-primary {
+  flex: 1;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #1B5E20 0%, #43A047 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-primary:active {
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  flex: 1;
+  padding: 14px 24px;
+  background: #E8F5E9;
+  color: #1B5E20;
+  border: 2px solid #1B5E20;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-secondary:active {
+  transform: translateY(-2px);
+}
+
+.version-free {
+  text-align: center;
+  font-size: 11px;
+  color: #999;
+  margin-top: 20px;
+}
